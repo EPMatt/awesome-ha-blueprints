@@ -103,6 +103,10 @@ The `helper_last_controller_event` (Helper - Last Controller Event) input serves
 
 It's also important to note that the controller doesn't natively support double press events. Instead , this blueprint provides virtual double press events. You can read more about them in the [general Controllers-Hooks Ecosystem documentation](/docs/controllers-hooks-ecosystem#virtual-events).
 
+### On and Off buttons with Zigbee2MQTT
+
+A short press of the On or Off button triggers its action when you release the button. Holding either button skips the short press action. For example, with the Light Hook, you can hold the Off (Hue) button to adjust the color without first turning the light off.
+
 ## Changelog
 
 <Changelog category='controllers' id='philips_929002398602' />

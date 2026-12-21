@@ -71,6 +71,10 @@ This integration provides the entity which represents a light in Home Assistant.
 
 If you want to link multiple lights to the same controller you can either use [Light Groups](https://www.home-assistant.io/integrations/light.group/) or build multiple Hooks linked to the same Controller.
 
+### Color temperature
+
+In Color Temperature mode, each step changes the color temperature by 250 K within the range supported by the light. Color up makes the light warmer (lower Kelvin), and Color down makes it cooler (higher Kelvin). If the controller supports continuous adjustment, hold the button to repeat the change and release it to stop.
+
 ## Changelog
 
 <Changelog category='hooks' id='light' />
