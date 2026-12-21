@@ -570,7 +570,11 @@ actions:
               sequence:
                 - action: light.turn_on
                   data:
-                    color_temp: '{{ state_attr(light,"color_temp")|int(0) + 50 }}'
+                    color_temp_kelvin: >-
+                      {% set lo = state_attr(light, 'min_color_temp_kelvin') | int(2000) %}
+                      {% set hi = state_attr(light, 'max_color_temp_kelvin') | int(6500) %}
+                      {% set current = state_attr(light, 'color_temp_kelvin') | int((lo + hi) // 2) %}
+                      {{ [hi, [lo, current - 250] | max] | min }}
                     transition: 0.25
                   entity_id: !input light
             - conditions: '{{ light_color_mode_id == "hs_color" }}'
@@ -587,7 +591,11 @@ actions:
               sequence:
                 - action: light.turn_on
                   data:
-                    color_temp: '{{ [state_attr(light,"color_temp")|int(0) - 50, 1]|max }}'
+                    color_temp_kelvin: >-
+                      {% set lo = state_attr(light, 'min_color_temp_kelvin') | int(2000) %}
+                      {% set hi = state_attr(light, 'max_color_temp_kelvin') | int(6500) %}
+                      {% set current = state_attr(light, 'color_temp_kelvin') | int((lo + hi) // 2) %}
+                      {{ [hi, [lo, current + 250] | max] | min }}
                     transition: 0.25
                   entity_id: !input light
             - conditions: '{{ light_color_mode_id == "hs_color" }}'
@@ -607,7 +615,11 @@ actions:
                     sequence:
                       - action: light.turn_on
                         data:
-                          color_temp: '{{ state_attr(light,"color_temp")|int(0) + 50 }}'
+                          color_temp_kelvin: >-
+                            {% set lo = state_attr(light, 'min_color_temp_kelvin') | int(2000) %}
+                            {% set hi = state_attr(light, 'max_color_temp_kelvin') | int(6500) %}
+                            {% set current = state_attr(light, 'color_temp_kelvin') | int((lo + hi) // 2) %}
+                            {{ [hi, [lo, current - 250] | max] | min }}
                           transition: 0.25
                         entity_id: !input light
                       - delay:
@@ -634,7 +646,11 @@ actions:
                     sequence:
                       - action: light.turn_on
                         data:
-                          color_temp: '{{ [state_attr(light,"color_temp")|int(0) - 50, 1]|max }}'
+                          color_temp_kelvin: >-
+                            {% set lo = state_attr(light, 'min_color_temp_kelvin') | int(2000) %}
+                            {% set hi = state_attr(light, 'max_color_temp_kelvin') | int(6500) %}
+                            {% set current = state_attr(light, 'color_temp_kelvin') | int((lo + hi) // 2) %}
+                            {{ [hi, [lo, current + 250] | max] | min }}
                           transition: 0.25
                         entity_id: !input light
                       - delay:
