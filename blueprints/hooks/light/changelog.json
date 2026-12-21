@@ -285,5 +285,14 @@
         "breaking": false
       }
     ]
+  },
+  {
+    "date": "2026.12.21",
+    "changes": [
+      {
+        "description": "Use `color_temp_kelvin` for single and repeated color temperature adjustments in 250 K steps within the light’s supported range.",
+        "breaking": false
+      }
+    ]
   }
 ]

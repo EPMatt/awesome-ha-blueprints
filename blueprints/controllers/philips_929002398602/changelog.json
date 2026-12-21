@@ -70,5 +70,18 @@
         "breaking": false
       }
     ]
+  },
+  {
+    "date": "2026.12.21",
+    "changes": [
+      {
+        "description": "Recognize `Hue dimmer switch gen 2` in the Zigbee2MQTT device selector while retaining support for older model names.",
+        "breaking": false
+      },
+      {
+        "description": "Trigger On and Off short press actions on release in Zigbee2MQTT so holding either button no longer triggers a short press.",
+        "breaking": false
+      }
+    ]
   }
 ]
