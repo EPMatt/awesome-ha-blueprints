@@ -285,5 +285,14 @@
         "breaking": false
       }
     ]
+  },
+  {
+    "date": "2026.12.21",
+    "changes": [
+      {
+        "description": "Use `color_temp_kelvin` instead of the `color_temp` (mireds) attribute and `light.turn_on` parameter, removed in Home Assistant 2026.3. The color temperature step stays 50 mireds, now converted to Kelvin and clamped to the light's supported range.",
+        "breaking": false
+      }
+    ]
   }
 ]
