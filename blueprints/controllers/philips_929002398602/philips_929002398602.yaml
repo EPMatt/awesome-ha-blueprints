@@ -42,8 +42,12 @@ blueprint:
             # source: https://www.zigbee2mqtt.io/devices/929002398602.html#philips-929002398602
             - integration: mqtt
               manufacturer: Philips
+              model: Hue dimmer switch gen 2
+            # For backwards compatibility with z2m <= 2.9.1. Description was changed in z2m 2.9.2
+            - integration: mqtt
+              manufacturer: Philips
               model: Hue dimmer switch
-            # For backwards compatability with z2m 1.x. model_id is added to end of model rather than a seperate attribute in z2m 2.x
+            # For backwards compatibility with z2m 1.x. model_id is added to end of model rather than a seperate attribute in z2m 2.x
             - integration: mqtt
               manufacturer: Philips
               model: Hue dimmer switch (929002398602)
