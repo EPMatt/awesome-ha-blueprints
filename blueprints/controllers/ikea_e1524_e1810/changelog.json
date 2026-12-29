@@ -211,5 +211,14 @@
         "breaking": false
       }
     ]
+  },
+  {
+    "date": "2026.12.29",
+    "changes": [
+      {
+        "description": "Remove the `max_exceeded` option, which has no effect with `mode: restart`.",
+        "breaking": false
+      }
+    ]
   }
 ]
