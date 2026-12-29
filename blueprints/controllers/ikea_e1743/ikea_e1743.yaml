@@ -13,7 +13,7 @@ blueprint:
 
     ## More Info
 
-    ℹ️ Version 2025.04.19
+    ℹ️ Version 2026.12.29
     📝 [Changelog](https://epmatt.github.io/awesome-ha-blueprints/docs/blueprints/controllers/ikea_e1743/#changelog)
     📕 Full documentation regarding this blueprint is available [here](https://epmatt.github.io/awesome-ha-blueprints/docs/blueprints/controllers/ikea_e1743).
 
@@ -245,7 +245,6 @@ variables:
   # build data to send within a controller event
   controller_id: !input controller_device
 mode: restart
-max_exceeded: silent
 triggers:
   # triggers for zigbee2mqtt mqtt device action
   - trigger: device
