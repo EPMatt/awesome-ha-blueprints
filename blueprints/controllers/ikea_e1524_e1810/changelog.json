@@ -211,5 +211,14 @@
         "breaking": false
       }
     ]
+  },
+  {
+    "date": "2026.12.30",
+    "changes": [
+      {
+        "description": "Remove the unnecessary `max_exceeded: silent` option, which has no effect when using `mode: restart`.",
+        "breaking": false
+      }
+    ]
   }
 ]
