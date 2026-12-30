@@ -403,7 +403,6 @@ variables:
   # build data to send within a controller event
   controller_id: !input controller_device
 mode: restart
-max_exceeded: silent
 triggers:
   # triggers for zigbee2mqtt mqtt device action
   - trigger: device
